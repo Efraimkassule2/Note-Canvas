@@ -1,0 +1,6 @@
+{
+  "name": "Canvas Note",
+  "description": "Bloco de notas com tela infinita e cálculo inteligente ao digitar '=' em qualquer nota.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
